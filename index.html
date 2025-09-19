@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Science of Chemical Reactions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- MathJax for rendering chemical formulas -->
+    <script>
+        MathJax = {
+          tex: {
+            inlineMath: [['$', '$'], ['\\(', '\\)']]
+          },
+          svg: {
+            fontCache: 'global'
+          }
+        };
+    </script>
+    <script type="text/javascript" id="MathJax-script" async
+      src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js">
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f1f5f9;
+        }
+        .reaction-card {
+            background-color: white;
+            border-radius: 0.75rem;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+        }
+        .reaction-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+        }
+        .formula {
+            background-color: #e2e8f0;
+            color: #1e293b;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 1.1rem;
+            text-align: center;
+            overflow-x: auto;
+            white-space: pre-wrap;
+        }
+    </style>
+</head>
+<body class="text-slate-800">
+
+    <div class="container mx-auto p-4 md:p-8">
+
+        <header class="text-center mb-10">
+            <h1 class="text-4xl md:text-5xl font-bold text-slate-900">The Science of Chemical Reactions</h1>
+            <p class="text-slate-600 mt-2">Exploring the chemistry behind everyday phenomena.</p>
+        </header>
+
+        <!-- Everyday Chemical Reactions Section -->
+        <section>
+            <h2 class="text-3xl font-bold mb-6 text-center text-slate-900">Common Chemical Reactions</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                <!-- Fuel Combustion -->
+                <div class="reaction-card p-6">
+                    <h3 class="text-2xl font-bold mb-3 flex items-center">
+                        <span class="text-3xl mr-3">🔥</span> Fuel Combustion
+                    </h3>
+                    <p class="mb-4">Combustion is a rapid reaction between a fuel (like wood) and oxygen that produces heat and light. In complete combustion, the carbon and hydrogen in the fuel combine with oxygen to form carbon dioxide and water.</p>
+                    <div class="formula">
+                        <p class="font-semibold mb-2">Simplified Equation (for Glucose):</p>
+                        <p>$C_6H_{12}O_6(s) + 6O_2(g) \rightarrow 6CO_2(g) + 6H_2O(l) + Energy$</p>
+                    </div>
+                </div>
+
+                <!-- Rust Formation -->
+                <div class="reaction-card p-6">
+                    <h3 class="text-2xl font-bold mb-3 flex items-center">
+                        <span class="text-3xl mr-3">🔩</span> Rust Formation
+                    </h3>
+                    <p class="mb-4">Rusting is the corrosion of iron when it's exposed to oxygen and water. It's an oxidation process where iron atoms lose electrons. The resulting reddish-brown substance is hydrated iron(III) oxide.</p>
+                    <div class="formula">
+                        <p class="font-semibold mb-2">Overall Equation:</p>
+                        <p>$4Fe(s) + 3O_2(g) + 2nH_2O(l) \rightarrow 2Fe_2O_3 \cdot nH_2O(s)$</p>
+                    </div>
+                </div>
+
+                <!-- Fruit Ripening -->
+                <div class="reaction-card p-6">
+                    <h3 class="text-2xl font-bold mb-3 flex items-center">
+                        <span class="text-3xl mr-3">🥭</span> Fruit Ripening
+                    </h3>
+                    <p class="mb-4">Ripening involves a series of biochemical reactions controlled by enzymes. Starches are converted into simpler, sweet sugars. This process is triggered by the plant hormone ethylene, which acts as a signaling molecule.</p>
+                     <div class="formula">
+                        <p class="font-semibold mb-2">Key Hormone:</p>
+                        <p>Ethylene: $C_2H_4$</p>
+                        <p class="mt-2 text-sm">(Controls enzymatic breakdown of starch into sugar)</p>
+                    </div>
+                </div>
+
+                <!-- Corrosion of Limestone -->
+                <div class="reaction-card p-6">
+                    <h3 class="text-2xl font-bold mb-3 flex items-center">
+                        <span class="text-3xl mr-3">🗿</span> Corrosion of Limestone
+                    </h3>
+                    <p class="mb-4">Acid rain, containing acids like sulfuric acid from pollution, reacts with limestone (calcium carbonate). This reaction dissolves the stone, converting it into a soluble salt, water, and carbon dioxide gas.</p>
+                    <div class="formula">
+                        <p class="font-semibold mb-2">Acid Rain Reaction:</p>
+                        <p>$CaCO_3(s) + H_2SO_4(aq) \rightarrow CaSO_4(aq) + H_2O(l) + CO_2(g)$</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Signs of a Reaction Section -->
+        <section class="mt-16">
+            <h2 class="text-3xl font-bold mb-6 text-center text-slate-900">Observable Signs of a Reaction</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Color Change -->
+                <div class="reaction-card p-6">
+                    <h3 class="text-xl font-bold mb-3 flex items-center"><span class="text-2xl mr-3">🎨</span> Color Change</h3>
+                    <p>Example: The iodine test for starch. Iodine ($I_2$) fits into the starch helix, creating a new complex that absorbs light differently, appearing blue-black.</p>
+                </div>
+                
+                <!-- Precipitate Formation -->
+                <div class="reaction-card p-6">
+                    <h3 class="text-xl font-bold mb-3 flex items-center"><span class="text-2xl mr-3">🧪</span> Precipitate Formation</h3>
+                    <p>Example: Benedict's test. Blue, soluble Copper(II) ions ($Cu^{2+}$) are reduced by sugar to form red, insoluble Copper(I) oxide ($Cu_2O$), which separates from the solution.</p>
+                </div>
+
+                <!-- Gas Formation -->
+                <div class="reaction-card p-6">
+                    <h3 class="text-xl font-bold mb-3 flex items-center"><span class="text-2xl mr-3">💨</span> Gas Formation</h3>
+                    <p>Example: Acid on limestone. Carbon dioxide ($CO_2$) gas is produced, which you can see as bubbles or fizzing. See the limestone corrosion equation above.</p>
+                </div>
+
+                <!-- Sparks or Explosions -->
+                <div class="reaction-card p-6">
+                    <h3 class="text-xl font-bold mb-3 flex items-center"><span class="text-2xl mr-3">💥</span> Sparks or Explosions</h3>
+                     <p class="mb-4">Example: Sodium metal in water. The reaction is highly exothermic, releasing enough heat to ignite the hydrogen gas ($H_2$) it produces.</p>
+                    <div class="formula text-base">
+                        <p>$2Na(s) + 2H_2O(l) \rightarrow 2NaOH(aq) + H_2(g) + Heat$</p>
+                    </div>
+                </div>
+
+                <!-- Temperature Change -->
+                <div class="reaction-card p-6">
+                    <h3 class="text-xl font-bold mb-3 flex items-center"><span class="text-2xl mr-3">🌡️</span> Temperature Change</h3>
+                    <p>Exothermic reactions release heat (get hotter), while endothermic reactions absorb heat (get colder). Dissolving caustic soda in water is a classic exothermic process.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <footer class="text-center mt-12 text-slate-500">
+            <p>&copy; 2024 Chemical Reaction Demonstrator. Built for educational purposes.</p>
+        </footer>
+
+    </div>
+</body>
+</html>
